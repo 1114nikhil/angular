@@ -1,0 +1,23 @@
+<h3>Employee Details</h3>
+
+<p>Employee ID: {{ empId }}</p>
+
+@if (employee(); as emp) {
+
+<div>
+    <p>Name: {{ emp.first_name+" "+emp.last_name}}</p>
+
+    <p>Designation: {{ emp.email }}</p>
+
+
+</div>
+
+<input #employeeName type="text" [value]="emp.first_name" />
+
+} @else {
+<p>Loading employee details...</p>
+}
+
+<hr>
+
+<ng-content></ng-content>

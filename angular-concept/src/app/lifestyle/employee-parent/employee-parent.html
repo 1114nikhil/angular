@@ -1,0 +1,19 @@
+<h2>Employee Management System</h2>
+
+<button (click)="changeEmployee()">
+    Load Employee 2
+</button>
+
+<button (click)="toggleEmployee()">
+    Show / Hide Employee
+</button>
+
+<hr>
+
+@if (showEmployee) {
+<app-employee-detail [empId]="empId">
+
+    <p>Employee information from HR department</p>
+
+</app-employee-detail>
+}
